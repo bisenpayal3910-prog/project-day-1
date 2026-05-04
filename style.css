@@ -67,7 +67,9 @@ scale: 1;
 .hero button {
   padding: 10px 20px;
   border: none;
-  background: #fff;
+  background: #ffffff76;
+
+  
   color: #333;
   cursor: pointer;
   transition: 0.3s;
@@ -76,7 +78,7 @@ box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);
 }
 
 .hero button:hover {
- background-color: rgba(184, 135, 11, 0.678);
+ background-color: rgba(184, 135, 11, 0.92);
   transform: scale(1.1);
 }
 
@@ -134,9 +136,10 @@ box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);
   margin-top: 10px;
   padding: 10px;
   border: none;
-  background: #4facfe;
+  background: #4facfecf;
   color: white;
   cursor: pointer;
+  border-radius: 20px;
 }
 .plan button:hover{
   scale:0.8;
